@@ -9,6 +9,7 @@ The price-capture and comparison scripts used by the ServerBudget site group. Th
 - `build_couponbun_refresh_config.py` — Regenerates the page/watch-section config from the public sitemap and the ledger page.
 - `couponbun_index_diff.py` — Compares the ledger index against the public sitemap.
 - `couponbun_daily_refresh_run.sh` — One-command runner for a given date: start Chrome CDP if needed, fetch twice, then compare.
+- `reports/` — Weekly price-comparison snapshots of couponbun.com. One dated markdown file per week; raw capture logs are not committed.
 
 ## Rules baked into the scripts
 
